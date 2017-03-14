@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{block name='title'}标题{/block}</title>
+    <link rel="stylesheet" href="/static/layui/css/layui.css">
+    <link rel="stylesheet" href="/static/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+    {block name='css'}{/block}
+</head>
+<body>
+<div class="layui-layout-admin">
+{block name="nav"}
+    <div class="layui-header">
+        <ul class="layui-nav nav-right" lay-filter="">
+            <li class="layui-nav-item"><a href="/">直播聚合</a></li>
+            <li class="layui-nav-item layui-this"><a href="/admin">控制中心</a></li>
+            <li class="layui-nav-item"><a href="">观看历史记录</a></li>
+            <li class="layui-nav-item">
+                <a href="javascript:;">用户</a>
+                <dl class="layui-nav-child">
+                    <dd><a href="{:url('/admin/quit')}">退出</a></dd>
+                    <dd><a href="">留言</a></dd>
+                </dl>
+            </li>
+            <li class="layui-nav-item"><a href="mailto:admin@kuddy.cn">邮件反馈</a></li>
+        </ul>
+    </div>
+{/block}
+{block name="menu"}
+    <div class="layui-side layui-bg-black">
+        <div class="layui-side-scroll">
+            <ul class="layui-nav layui-nav-tree" lay-filter="admin">
+                <li class="layui-nav-item layui-nav-itemed">
+                    <a href="javascript:;">网站设置</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="javascript:;">常用设置</a></dd>
+                        <dd><a href="javascript:;">高级设置</a></dd>
+                    </dl>
+                </li>
+                <li class="layui-nav-item layui-nav-itemed">
+                    <a href="javascript:;">用户管理</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="{:url('admin/admin/index')}">管理员设置</a></dd>
+                        <dd><a href="">用户设置</a></dd>
+                        <dd><a href="{:url('admin/role/index')}">角色设置</a></dd>
+                        <dd><a href="{:url('admin/module/index')}">菜单与权限</a></dd>
+                        <dd><a href="">登录日志</a></dd>
+                    </dl>
+                </li>
+                <li class="layui-nav-item layui-nav-itemed">
+                    <a href="javascript:;">留言板</a>
+                    <dl class="layui-nav-child">
+                        <dd><a href="">留言板设置</a></dd>
+                    </dl>
+                </li>
+            </ul>
+        </div>
+    </div>
+{/block}
+{block name="main"}{/block}
+{block name="footer"}{/block}
+</div>
+<script src="/static/js/jquery.min.js"></script>
+<script src="/static/layui/layui.js"></script>
+<script src="/static/bootstrap/js/bootstrap.min.js"></script>
+<script src="/static/tabledit/jquery.tabledit.min.js"></script>
+<script src="/static/js/admin.js"></script>
+{block name='script'}{/block}
+</body>
+</html>
