@@ -1,0 +1,81 @@
+a:hover, a:focus{
+    text-decoration: none;
+}
+
+.admin-captcha{
+    padding: 0;
+}
+
+.admin-captcha img{
+    border: 1px solid #e6e6e6;
+}
+
+.nav-right{
+    position: absolute;
+    right: 0;
+}
+
+.layui-nav-child dd{
+    line-height: 36px;
+}
+
+.custom-legend{
+    width: auto;
+    margin-bottom: auto;
+    border-bottom: none;
+}
+
+.custom-top{
+    margin-top: 30px;
+}
+
+dl.layui-nav-child{
+    margin-bottom: auto;
+}
+
+label.layui-form-label{
+    margin-bottom: auto;
+}
+
+.table td{
+    vertical-align: middle !important;
+}
+
+/*
+房间列表
+ */
+.room-info h5 {
+    text-align: center;
+    color: #337ab7;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-size: 11pt;
+}
+
+.room-info p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 55%;
+    float: left;
+    margin-bottom: 15px;
+    font-size: 10pt;
+}
+
+.room-info p:last-child{
+    text-align: right;
+    width: 45%;
+    float: right;
+}
+
+.room-img {
+    background-size: 100% auto;
+    overflow: hidden;
+}
+
+.thumbnail {
+    margin-bottom: 5px;
+}
